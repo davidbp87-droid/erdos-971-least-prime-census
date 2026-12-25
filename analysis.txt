@@ -1,0 +1,41 @@
+rows 99999 d range 2 100000
+max maxp (22736699, 97259, 75352)
+global min margin 4.44036e-05
+max ratio maxp/(phi log d) = 20.35476330539401 at d = 97259 a = 75352 maxp = 22736699 phi = 97258
+range [100,1000] count 901
+  c0: minprop 0.104167 at d=105 (5/48)  meanprop 0.255100
+  c01: minprop 0.104167 at d=105 (5/48)  meanprop 0.223619
+  c025: minprop 0.062500 at d=102 (2/32)  meanprop 0.185316
+  c05: minprop 0.000000 at d=102 (0/32)  meanprop 0.135399
+  c1: minprop 0.000000 at d=102 (0/32)  meanprop 0.070325
+  c2: minprop 0.000000 at d=100 (0/40)  meanprop 0.020213
+range [1000,10000] count 9001
+  c0: minprop 0.186111 at d=3150 (134/720)  meanprop 0.293335
+  c01: minprop 0.152778 at d=3150 (110/720)  meanprop 0.261251
+  c025: minprop 0.111111 at d=1260 (32/288)  meanprop 0.219347
+  c05: minprop 0.079861 at d=1008 (23/288)  meanprop 0.163579
+  c1: minprop 0.025000 at d=1386 (9/360)  meanprop 0.092514
+  c2: minprop 0.002778 at d=1386 (1/360)  meanprop 0.029977
+range [10000,50000] count 40001
+  c0: minprop 0.213750 at d=11550 (513/2400)  meanprop 0.311678
+  c01: minprop 0.187917 at d=11550 (451/2400)  meanprop 0.278211
+  c025: minprop 0.162917 at d=11550 (391/2400)  meanprop 0.234947
+  c05: minprop 0.108333 at d=11550 (260/2400)  meanprop 0.178285
+  c1: minprop 0.055122 at d=10710 (127/2304)  meanprop 0.103464
+  c2: minprop 0.013573 at d=12558 (43/3168)  meanprop 0.034607
+range [50000,100000] count 50001
+  c0: minprop 0.243403 at d=60060 (2804/11520)  meanprop 0.318848
+  c01: minprop 0.219444 at d=60060 (2528/11520)  meanprop 0.284608
+  c025: minprop 0.183333 at d=60060 (2112/11520)  meanprop 0.242034
+  c05: minprop 0.128646 at d=60060 (1482/11520)  meanprop 0.184910
+  c1: minprop 0.069792 at d=60060 (804/11520)  meanprop 0.107758
+  c2: minprop 0.018899 at d=66990 (254/13440)  meanprop 0.036951
+range [1000,100000] count 99001
+  c0: minprop 0.186111 at d=3150 (134/720)  meanprop 0.313632
+  c01: minprop 0.152778 at d=3150 (110/720)  meanprop 0.279900
+  c025: minprop 0.111111 at d=1260 (32/288)  meanprop 0.237108
+  c05: minprop 0.079861 at d=1008 (23/288)  meanprop 0.180294
+  c1: minprop 0.025000 at d=1386 (9/360)  meanprop 0.104637
+  c2: minprop 0.002778 at d=1386 (1/360)  meanprop 0.035370
+worst d>=10000 for c=0.1: [('11550', 0.1879), ('10010', 0.1955), ('10920', 0.2014), ('30030', 0.2028), ('13860', 0.2062), ('13650', 0.2069), ('11970', 0.2083), ('18480', 0.2083), ('13090', 0.2091), ('14630', 0.2104)]
+worst d>=10000 for c=0: [('11550', 0.2137), ('30030', 0.2219), ('13860', 0.2222), ('10920', 0.2231), ('13650', 0.2236), ('16170', 0.2244), ('11970', 0.2269), ('10710', 0.2283), ('18480', 0.2286), ('14280', 0.2318)]

@@ -1,0 +1,6 @@
+Clean-copy test 2026-12-24: copied publish-971 to /tmp/clean-971,
+gcc -O2 -o census971 census971.c -lm,
+./census971 2000 20000000 -> D=2000 FNV1A64=d7d8ee33e1a01eaa,
+python3 verify971.py census.csv 2000 -> PASS rows d=2..2000 match
+independent recomputation; negative controls tamper c0/maxp/phi DETECTED;
+OVERALL PASS.
