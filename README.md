@@ -75,3 +75,10 @@ December 2026 claims. Search report, not a proof of priority.
 Computed with AI assistance: Muse (Meta) Spark 1.3 wrote and ran the code
 and checks, commissioned and authorized by David Balsa, who did not
 personally verify the mathematics. No peer review. See SUBMISSION.md.
+
+## Follow-up (2026-12-26)
+
+See FOLLOWUP.md: an independently written parallel verifier
+(`followup_verify971.cpp`) recomputes p(a,d) for every d ≤ 10^5 in
+one command, compares every row of census.csv and prints per-block
+checkpoint digests (log: `followup_verification.log`).

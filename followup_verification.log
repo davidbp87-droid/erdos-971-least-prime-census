@@ -1,0 +1,15 @@
+primes to 30000000: 1857859
+[full] d=2..100000 rows matching census.csv: 99999/99999 (520.1s)
+  block d in [0,9999] digest 87daeccbd62c3315
+  block d in [10000,19999] digest cbc60f314059de27
+  block d in [20000,29999] digest 07da17ded8291841
+  block d in [30000,39999] digest 7e5b9e5700d0c01a
+  block d in [40000,49999] digest c9c1571670311e27
+  block d in [50000,59999] digest c7c3c98a09c19da4
+  block d in [60000,69999] digest 42e5d1d50ae95b8b
+  block d in [70000,79999] digest cde88571cbffbb21
+  block d in [80000,89999] digest 5d3e7e7e065ff269
+  block d in [90000,99999] digest 01b43ccc4a9b4242
+  block d in [100000,100000] digest 8b809fb9b971afa3
+[negative control] tampered phi DETECTED
+OVERALL PASS
